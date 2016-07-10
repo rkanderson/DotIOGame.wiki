@@ -68,18 +68,15 @@ Tap the top-right corner of the screen to leave a blob of goop
   * MainScene.swift
   * TutorialScene.swift
   * GameScene.swift
-  * Player.swift
+  * PlayerCreature.swift
   * EnemyCreature.swift
+  * AIEnemyCreature.swift
   * EnergyOrb.swift
   * SlimeBlob.swift
 * SKS
   * MainScene.sks
   * TutorialScene.sks
   * GameScene.sks
-  * Player.sks
-  * EnemyCreature.sks
-  * EnergyOrb.sks
-  * SlimeBlob.sks
 
 [Back to top ^](#)
 
