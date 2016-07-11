@@ -114,6 +114,7 @@ _finishing a playable build_
 #### Week 3
 * Multi-Player (I will need to first complete the Sushi-Neko firebase tutorial)
 * AI Players
+* Leaderboard graphic on play screen
 
 #### Week 4
 * Respawn screen
