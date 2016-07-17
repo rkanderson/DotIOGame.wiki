@@ -68,12 +68,13 @@ Tap the top-right corner of the screen to leave a blob of goop
   * MainScene.swift
   * TutorialScene.swift
   * GameScene.swift
+  * Creature.swift
   * PlayerCreature.swift
-  * EnemyCreature.swift
-  * AIEnemyCreature.swift
+  * AICreature.swift
   * EnergyOrb.swift
   * GoopMine.swift
   * BoostButton.swift
+  * MineButton.swift
   * BoundByCircle.swift
 * SKS
   * MainScene.sks
