@@ -115,8 +115,8 @@ _finishing a playable build_
 * Spawn orbs upon player death
 
 #### Week 3
-* Multi-Player (I will need to first complete the Sushi-Neko firebase tutorial)
-* AI Players
+* Optimize performance with RNG AI players
+* Make better AI Players
 * Leaderboard graphic on play screen
 * Adjust constants while user testing to make things fun. Some things that will need to be perfected include the player’s normal speed in relation to size, player's boosting speed in relation to normal speed, player’s turning radius, impulse force after leaving goop and deceleration back to regular speed, speed debuff, amount of time in which the speed debuff is active, radius of goop blob in relation to player size, time a goop blob takes to evaporate to energy orbs after being spawned, growth value of a single orb, radius of an orb field spawned after player death in relation to the player's radius.
 
